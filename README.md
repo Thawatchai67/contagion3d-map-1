@@ -4,4 +4,4 @@
 
 © OpenStreetMap contributors, ODbL https://www.openstreetmap.org/copyright (Geofabrik extracts)
 
-bangladesh, chubu-2, hainan, kansai, macau, myanmar, sumatra, turkey
+bangladesh, chubu-2, hainan, java-1, kansai, macau, myanmar, sumatra, turkey
