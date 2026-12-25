@@ -1,0 +1,1 @@
+C3D_EXTRA("0_21",{"nm":[["Sumprabum Township Hospital"]],"b":{"2":{"d":"86sZ2sqS0ALUAJT"},"33":{"d":"06apo1eWE02Ue12Ud1"},"35":{"d":"06wmq1m_e10EMY1EMX1"},"36":{"p":"80ykt1uir10"},"37":{"d":"06mvv1sjY20FHW1FJV06Z7k203IO5IN06wKee40LAY1NAX1"},"46":{"d":"06yaW2-cr200PY11NX1"},"48":{"d":"86aon2aj30Z1a1a2b1Y1Z286W1wj30OAY1MAX1"},"49":{"d":"8Aqui2u-E0VKo1RGi1TIh1VKn1"}}});

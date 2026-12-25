@@ -1,0 +1,1 @@
+C3D_EXTRA("10_-1",{"nm":[["SMA Negeri 1 Pulau Laut"],["Puskesmas Pulau Laut"],["Kantor Kecamatan Pulau Laut"],["Kepolisian Sektor Pulau Laut"]],"b":{"61":{"p":"40cZ_2crd20A2va3nl52C4X7s10E6j6w30"}}});

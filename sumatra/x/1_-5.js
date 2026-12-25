@@ -1,0 +1,1 @@
+C3D_EXTRA("1_-5",{"nm":[["Jalan Lintas Barat Sumatera"]],"b":{"62":{"n":"00eZW3-xq2Y7uX300e9bg1y5uX300wHjVsAuX3"},"63":{"d":"06kly2YoX30ATg1ATf106gw2rW806KQ6IP","n":"00iuy2iyW3i7e_200-Fld1y6e_200sEle1y6e_200oTxm2y6e_200YEtk1c6-_300i6fn1s5uX300u8dg1i8uX300kBpf1m6uX3"}}});
